@@ -165,4 +165,4 @@ Do not enter secrets or production credentials into the demo interface.
 
 ## License
 
-No license has been declared for this repository. Copyright remains with the author unless an open-source license is added.
+This project is licensed under the MIT License. Copyright (c) 2026 Vishal Shukla.
