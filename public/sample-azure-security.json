@@ -1,0 +1,8 @@
+[
+  {"id":"AZ-1","time":"15:06:21","agent":"global-admin@contoso.com","source":"Microsoft Entra","rule":"Impossible travel sign-in detected","severity":"Critical","score":15,"status":"Open","fix":"Revoke sessions, reset credentials, require MFA, and review conditional access logs."},
+  {"id":"AZ-2","time":"15:02:48","agent":"vm-prod-east","source":"Microsoft Defender","rule":"Suspicious process executed on virtual machine","severity":"High","score":12,"status":"Investigating","fix":"Run endpoint isolation, collect process evidence, and patch the affected VM."},
+  {"id":"AZ-3","time":"14:57:16","agent":"storage-prod","source":"Azure Storage","rule":"Storage account public blob access enabled","severity":"Critical","score":14,"status":"Open","fix":"Disable public access, review blob inventory, and rotate any exposed SAS tokens."},
+  {"id":"AZ-4","time":"14:51:32","agent":"service-principal-2026","source":"Azure Activity","rule":"Contributor role assigned outside change window","severity":"High","score":11,"status":"Open","fix":"Revoke the role assignment and review privileged identity management approvals."},
+  {"id":"AZ-5","time":"14:47:05","agent":"logic-app-prod","source":"Azure Monitor","rule":"Repeated outbound requests to a malicious domain","severity":"Medium","score":8,"status":"Resolved","fix":"Block the domain, review workflow history, and rotate downstream secrets."},
+  {"id":"AZ-6","time":"14:43:14","agent":"kv-production","source":"Key Vault","rule":"Secret retrieved by an unrecognized application","severity":"High","score":12,"status":"Open","fix":"Disable the application identity, rotate the secret, and review Key Vault audit events."}
+]

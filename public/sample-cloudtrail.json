@@ -1,0 +1,8 @@
+[
+  {"id":"AWS-1","time":"15:03:12","agent":"arn:aws:iam::123456789012:root","source":"CloudTrail","rule":"Root account console login from new location","severity":"Critical","score":15,"status":"Open","fix":"Disable root access keys, enable MFA, review identity activity, and rotate exposed credentials."},
+  {"id":"AWS-2","time":"15:01:44","agent":"backup-role","source":"CloudTrail","rule":"IAM policy changed to allow unrestricted actions","severity":"High","score":12,"status":"Open","fix":"Restore the previous policy and review the principal's CloudTrail and Config history."},
+  {"id":"AWS-3","time":"14:58:20","agent":"prod-s3-audit","source":"CloudTrail","rule":"S3 public access block removed","severity":"Critical","score":14,"status":"Investigating","fix":"Re-enable block public access, revoke anonymous grants, and audit bucket objects."},
+  {"id":"AWS-4","time":"14:54:09","agent":"security-lambda","source":"GuardDuty","rule":"EC2 instance made a cryptocurrency mining request","severity":"Critical","score":15,"status":"Open","fix":"Isolate the instance, capture evidence, terminate workloads, and rotate attached IAM credentials."},
+  {"id":"AWS-5","time":"14:49:33","agent":"developer-role","source":"CloudTrail","rule":"Security group opened SSH to the internet","severity":"High","score":11,"status":"Open","fix":"Restrict SSH to approved administrative networks and review permitted key usage."},
+  {"id":"AWS-6","time":"14:45:08","agent":"audit-account","source":"CloudTrail","rule":"CloudTrail logging configuration modified","severity":"Medium","score":8,"status":"Resolved","fix":"Restore organization trail configuration and alert on logging changes."}
+]

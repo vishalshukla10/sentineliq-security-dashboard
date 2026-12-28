@@ -1,0 +1,82 @@
+[
+  {
+    "cveID": "CVE-2024-3094",
+    "vendorProject": "XZ Utils",
+    "product": "xz",
+    "vulnerabilityName": "XZ Utils Backdoor Vulnerability",
+    "dateAdded": "2024-03-29",
+    "shortDescription": "Malicious code was introduced into xz compression software, potentially enabling remote SSH authentication bypass on affected Linux distributions.",
+    "requiredAction": "Identify affected package builds, downgrade to a known-good version, rebuild the system from trusted media, and rotate credentials exposed through affected hosts.",
+    "knownRansomwareCampaignUse": "Unknown"
+  },
+  {
+    "cveID": "CVE-2023-4863",
+    "vendorProject": "Google",
+    "product": "Chrome",
+    "vulnerabilityName": "WebP Heap Buffer Overflow",
+    "dateAdded": "2023-09-11",
+    "shortDescription": "Chrome and related software contain a heap buffer overflow in the libwebp image library.",
+    "requiredAction": "Update Chromium-based browsers and applications that embed libwebp. Restrict untrusted image downloads until patching is complete.",
+    "knownRansomwareCampaignUse": "Unknown"
+  },
+  {
+    "cveID": "CVE-2023-3519",
+    "vendorProject": "Citrix",
+    "product": "NetScaler ADC and Gateway",
+    "vulnerabilityName": "NetScaler ADC and Gateway Code Injection",
+    "dateAdded": "2023-07-19",
+    "shortDescription": "Unauthenticated remote code execution may be possible through crafted requests to an appliance.",
+    "requiredAction": "Apply vendor emergency patches, block public management access, and review appliance access and configuration logs.",
+    "knownRansomwareCampaignUse": "Known"
+  },
+  {
+    "cveID": "CVE-2023-34048",
+    "vendorProject": "VMware",
+    "product": "vCenter Server",
+    "vulnerabilityName": "vCenter Server Out-of-bounds Write",
+    "dateAdded": "2024-01-22",
+    "shortDescription": "A crafted network packet may allow remote code execution in the implementation of the DCE/RPC protocol.",
+    "requiredAction": "Patch vCenter Server, restrict management network access, and investigate virtual infrastructure audit logs.",
+    "knownRansomwareCampaignUse": "Unknown"
+  },
+  {
+    "cveID": "CVE-2021-44228",
+    "vendorProject": "Apache",
+    "product": "Log4j",
+    "vulnerabilityName": "Log4Shell Remote Code Execution",
+    "dateAdded": "2021-12-10",
+    "shortDescription": "A JNDI lookup feature in Log4j allows remote unauthenticated code execution.",
+    "requiredAction": "Upgrade to a patched Log4j release, remove affected components if necessary, isolate exposed services, and review application and network logs.",
+    "knownRansomwareCampaignUse": "Known"
+  },
+  {
+    "cveID": "CVE-2023-36884",
+    "vendorProject": "Microsoft",
+    "product": "Windows",
+    "vulnerabilityName": "Windows Search Remote Code Execution",
+    "dateAdded": "2023-07-17",
+    "shortDescription": "A crafted Office or malicious web document may lead to remote code execution.",
+    "requiredAction": "Deploy Microsoft security updates, block affected file types at email gateways, and isolate potentially compromised endpoints.",
+    "knownRansomwareCampaignUse": "Unknown"
+  },
+  {
+    "cveID": "CVE-2023-42793",
+    "vendorProject": "JetBrains",
+    "product": "TeamCity",
+    "vulnerabilityName": "TeamCity Authentication Bypass",
+    "dateAdded": "2023-09-19",
+    "shortDescription": "An authentication bypass may allow an unauthenticated attacker to take administrative control of TeamCity.",
+    "requiredAction": "Patch TeamCity immediately, rotate build secrets and signing credentials, and review CI/CD audit logs.",
+    "knownRansomwareCampaignUse": "Unknown"
+  },
+  {
+    "cveID": "CVE-2024-21762",
+    "vendorProject": "Fortinet",
+    "product": "FortiOS",
+    "vulnerabilityName": "FortiOS Out-of-bounds Write",
+    "dateAdded": "2024-02-09",
+    "shortDescription": "Out-of-bounds write in FortiOS SSL VPN may permit remote code execution.",
+    "requiredAction": "Install the vendor patch, disable SSL VPN until patched if possible, and rotate credentials used from exposed devices.",
+    "knownRansomwareCampaignUse": "Unknown"
+  }
+]

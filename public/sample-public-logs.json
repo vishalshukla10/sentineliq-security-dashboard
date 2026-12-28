@@ -1,0 +1,68 @@
+[
+  {
+    "time": "14:32:18",
+    "agent": "web-prod-01",
+    "source": "Apache",
+    "rule": "POST /wp-admin/login.php - repeated authentication failures",
+    "severity": "High",
+    "score": 11,
+    "status": "Open",
+    "id": "LOG-5001",
+    "fix": "Block the source IP, enable rate limiting, and confirm WordPress authentication logs."
+  },
+  {
+    "time": "14:31:42",
+    "agent": "api-prod-02",
+    "source": "Nginx",
+    "rule": "SQL injection pattern detected in request URL",
+    "severity": "Critical",
+    "score": 15,
+    "status": "Open",
+    "id": "LOG-5002",
+    "fix": "Block the request source, patch the application input validation, and review database audit logs."
+  },
+  {
+    "time": "14:29:03",
+    "agent": "mail-gateway",
+    "source": "Email Security",
+    "rule": "Suspicious executable attachment blocked",
+    "severity": "High",
+    "score": 12,
+    "status": "Investigating",
+    "id": "LOG-5003",
+    "fix": "Quarantine the attachment, block the sender, and scan recipient endpoints."
+  },
+  {
+    "time": "14:27:51",
+    "agent": "k8s-node-03",
+    "source": "Kubernetes",
+    "rule": "Container started with privileged security context",
+    "severity": "Critical",
+    "score": 14,
+    "status": "Open",
+    "id": "LOG-5004",
+    "fix": "Restart the pod without privileged mode and enforce pod security admission."
+  },
+  {
+    "time": "14:25:16",
+    "agent": "win-endpoint-04",
+    "source": "Windows",
+    "rule": "PowerShell downloaded and executed an encoded script",
+    "severity": "Critical",
+    "score": 15,
+    "status": "Open",
+    "id": "LOG-5005",
+    "fix": "Isolate the endpoint, collect memory and PowerShell logs, and rotate exposed credentials."
+  },
+  {
+    "time": "14:21:09",
+    "agent": "db-primary",
+    "source": "PostgreSQL",
+    "rule": "Database login attempt rejected for unknown user",
+    "severity": "Medium",
+    "score": 7,
+    "status": "Resolved",
+    "id": "LOG-5006",
+    "fix": "Confirm the account exists in IAM and add source IP restrictions."
+  }
+]

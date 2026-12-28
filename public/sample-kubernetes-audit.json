@@ -1,0 +1,8 @@
+[
+  {"id":"K8S-1","time":"15:08:44","agent":"k8s-node-03","source":"Kubernetes Audit","rule":"Pod created with privileged security context","severity":"Critical","score":15,"status":"Open","fix":"Delete the privileged pod and enforce restricted pod security admission."},
+  {"id":"K8S-2","time":"15:04:19","agent":"cluster-admin","source":"Kubernetes Audit","rule":"ClusterRoleBinding grants unrestricted cluster access","severity":"Critical","score":14,"status":"Open","fix":"Remove excessive permissions and replace them with scoped role bindings."},
+  {"id":"K8S-3","time":"14:59:51","agent":"payment-service","source":"Falco","rule":"Shell process spawned inside a running container","severity":"High","score":12,"status":"Investigating","fix":"Isolate the workload, capture the container filesystem, and patch the application."},
+  {"id":"K8S-4","time":"14:55:28","agent":"kube-system","source":"Kubernetes Audit","rule":"Secret read by an unexpected service account","severity":"High","score":11,"status":"Open","fix":"Audit the service account, restrict secret RBAC, and rotate exposed secrets."},
+  {"id":"K8S-5","time":"14:50:12","agent":"ingress-nginx","source":"Ingress Controller","rule":"Public endpoint accepting TLS requests with weak cipher suites","severity":"Medium","score":7,"status":"Resolved","fix":"Update the ingress TLS policy and require modern cipher suites."},
+  {"id":"K8S-6","time":"14:46:37","agent":"cron-health-check","source":"Falco","rule":"Container attempted to read cloud instance credentials","severity":"Critical","score":15,"status":"Open","fix":"Restrict workload identity access and isolate the node for investigation."}
+]
